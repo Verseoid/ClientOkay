@@ -5,7 +5,8 @@
     "dev": "next dev -p 3001",
     "build": "next build",
     "start": "next start -p 3001",
-    "deploy": "next build && npx --yes wrangler@4 pages deploy --branch main"
+    "deploy": "next build && npx --yes wrangler@4 pages deploy --branch main",
+    "waitlist:csv": "node scripts/waitlist-csv.mjs"
   },
   "dependencies": {
     "gsap": "^3.15.1",
