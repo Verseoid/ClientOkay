@@ -2,3 +2,7 @@ node_modules
 .next
 next-env.d.ts
 *.tsbuildinfo
+out
+.wrangler
+.dev.vars
+waitlist.csv

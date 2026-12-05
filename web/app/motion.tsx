@@ -168,6 +168,10 @@ export default function Motion() {
         });
       }
 
+      // ---- Footer wordmark rises in ----
+      gsap.from('.foot-big', { yPercent: 40, opacity: 0, ease: 'none',
+        scrollTrigger: { trigger: '.foot-big', start: 'top bottom', end: 'bottom bottom', scrub: true } });
+
       // ---- Nav: hide on scroll down, show on scroll up ----
       const nav = q('.nav');
       let lastY = 0;
