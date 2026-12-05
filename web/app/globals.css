@@ -549,3 +549,15 @@ a { color: inherit; text-decoration: none; }
     padding: 15px 20px; font-size: 15px; text-align: center;
   }
 }
+
+/* Browser autofill paints a light-blue box; keep the field on coral with ink text. */
+.wl-form input:-webkit-autofill,
+.wl-form input:-webkit-autofill:hover,
+.wl-form input:-webkit-autofill:focus {
+  -webkit-text-fill-color: var(--ink);
+  caret-color: var(--ink);
+  -webkit-box-shadow: 0 0 0 1000px var(--coral) inset;
+  box-shadow: 0 0 0 1000px var(--coral) inset;
+  transition: background-color 9999s ease-out 0s;
+}
+.wl-form input:autofill { background: transparent; }
