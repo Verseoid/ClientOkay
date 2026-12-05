@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { celebrate } from './feedback';
+import PostArt from './post-art';
 
 const TONES = ['ink', 'sand', 'coral', 'char', 'paper'];
 const START = new Set([1, 3, 5, 8, 10, 12]);
@@ -85,7 +86,7 @@ export function StepPhone() {
     <div className="step-art art-approve">
       <div className={`phone${ok ? ' is-ok' : ''}`}>
         <span className="ph-top"><span>Dec 11 · Instagram</span><span>3 of 12</span></span>
-        <span className="ph-post"><span className="ph-done">Approved ✓</span></span>
+        <span className="ph-post"><PostArt kind="hours" fit="meet" /><span className="ph-done">Approved ✓</span></span>
         <span className="ph-cap">Weekend hours are here. Fri–Sun, 8am till late.</span>
         <button ref={btn} type="button" className="ph-btn"
           onClick={() => { if (!ok) celebrate(btn.current); setOk(!ok); }}>
