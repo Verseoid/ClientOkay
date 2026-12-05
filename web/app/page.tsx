@@ -122,7 +122,7 @@ export default function Home() {
         </section>
 
         {/* 03 STEPS: horizontal pinned scroll */}
-        <section className="steps">
+        <section className="steps" id="how">
           <div className="steps-track">
             <article className="step">
               <div className="step-text">
@@ -171,7 +171,7 @@ export default function Home() {
         </section>
 
         {/* TRY IT: playable client view */}
-        <section className="try">
+        <section className="try" id="try">
           <div className="try-head">
             <span className="label">(04) Try it</span>
             <h2>Be the client<br />for <em>ten seconds.</em></h2>
@@ -188,7 +188,7 @@ export default function Home() {
         </section>
 
         {/* FAQ */}
-        <section className="faq">
+        <section className="faq" id="faq">
           <div>
             <span className="label">(06) Questions</span>
             <h2 className="faq-title">Questions,<br /><em>answered.</em></h2>
@@ -207,9 +207,39 @@ export default function Home() {
       </main>
 
       <footer className="foot">
-        <span>© 2026 ClientOkay</span>
-        <span>Made in Bengaluru</span>
-        <a href="#top">Back to top ↑</a>
+        <div className="foot-top">
+          <div className="foot-lead">
+            <p>Clients approve.<br /><em>You get back to work.</em></p>
+            <a href="#waitlist" className="foot-cta magnetic">Join the waitlist <span aria-hidden="true">→</span></a>
+          </div>
+          <nav className="foot-cols" aria-label="Footer">
+            <div>
+              <span className="foot-h">Site</span>
+              <a href="#how">How it works</a>
+              <a href="#try">Try it</a>
+              <a href="#faq">Questions</a>
+              <a href="#waitlist">Waitlist</a>
+            </div>
+            <div>
+              <span className="foot-h">Built for</span>
+              <span>Social-media agencies</span>
+              <span>Freelance managers</span>
+              <span>Small content studios</span>
+            </div>
+            <div>
+              <span className="foot-h">Status</span>
+              <span className="foot-status"><i />Early access</span>
+              <span>Opening December 2026</span>
+              <span>Made in Bengaluru</span>
+            </div>
+          </nav>
+        </div>
+        <div className="foot-big" aria-hidden="true">Client<b>Okay</b></div>
+        <div className="foot-bar">
+          <span>© 2026 ClientOkay</span>
+          <span>Nothing posts without a yes.</span>
+          <a href="#top">Back to top ↑</a>
+        </div>
       </footer>
 
       <Motion />

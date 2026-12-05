@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { celebrate } from './feedback';
+import PostArt from './post-art';
 
 const TONES = ['ink', 'sand', 'coral', 'char', 'paper'];
 const START = new Set([1, 3, 5, 8, 10, 12]);
@@ -63,7 +64,13 @@ export function StepChat() {
         <div className="msg them">Is December ready? Want to get it out of the way 🙏</div>
         {phase !== 'draft' && (
           <div className="msg me">December is ready for you<span className="url">clientokay.com/a/x7Kq…</span>
-            <span className="tick">{phase === 'sent' ? '✓' : '✓✓'}</span>
+            <span className="tick">10:42
+              {/* WhatsApp-style ticks: second check overlaps the first; coral once read */}
+              <svg viewBox="0 0 18 11" className={phase === 'sent' ? '' : 'read'} aria-label={phase === 'sent' ? 'Sent' : 'Read'}>
+                <path d="M1 6.2 3.9 9 10 1.6" />
+                {phase !== 'sent' && <path d="M7 8.2 7.8 9 13.9 1.6" />}
+              </svg>
+            </span>
           </div>
         )}
         {phase === 'typing' && <div className="msg them typing"><i /><i /><i /></div>}
@@ -85,7 +92,7 @@ export function StepPhone() {
     <div className="step-art art-approve">
       <div className={`phone${ok ? ' is-ok' : ''}`}>
         <span className="ph-top"><span>Dec 11 · Instagram</span><span>3 of 12</span></span>
-        <span className="ph-post"><span className="ph-done">Approved ✓</span></span>
+        <span className="ph-post"><PostArt kind="hours" fit="meet" /><span className="ph-done">Approved ✓</span></span>
         <span className="ph-cap">Weekend hours are here. Fri–Sun, 8am till late.</span>
         <button ref={btn} type="button" className="ph-btn"
           onClick={() => { if (!ok) celebrate(btn.current); setOk(!ok); }}>
