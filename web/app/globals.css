@@ -345,7 +345,9 @@ a { color: inherit; text-decoration: none; }
 .msg.them { background: #fff; align-self: flex-start; border-bottom-left-radius: 4px; }
 .msg.me { background: var(--ink); color: var(--bg); align-self: flex-end; border-bottom-right-radius: 4px; }
 .msg .url { display: block; margin-top: 6px; color: var(--coral); text-decoration: underline; text-underline-offset: 3px; font-size: 13px; }
-.msg .tick { display: block; text-align: right; font-size: 10px; opacity: .7; margin-top: 2px; }
+.msg .tick { display: flex; justify-content: flex-end; align-items: center; gap: 4px; font-size: 10px; color: rgba(245,243,238,.6); margin-top: 2px; }
+.msg .tick svg { width: 17px; height: 11px; fill: none; stroke: rgba(245,243,238,.6); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.msg .tick svg.read { stroke: var(--coral); }
 .typing { display: flex; gap: 4px; padding: 14px; }
 .typing i { width: 6px; height: 6px; border-radius: 50%; background: var(--mute); animation: dot 1s infinite; }
 .typing i:nth-child(2) { animation-delay: .15s; } .typing i:nth-child(3) { animation-delay: .3s; }
@@ -480,3 +482,6 @@ a { color: inherit; text-decoration: none; }
 .ph-post .post-art { position: absolute; inset: 0; transition: opacity .4s, scale .5s var(--ease); }
 .ph-done { position: relative; z-index: 1; }
 .phone.is-ok .ph-post .post-art { opacity: .18; scale: .94; }
+
+/* experiment: sharp-edged post images inside cards */
+.cv, .demo-img, .ph-post, .fl-img, .cal, .fl-post { border-radius: 0; }
