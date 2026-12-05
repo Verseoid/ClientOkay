@@ -1,6 +1,15 @@
-// Cloudflare Pages: serves the Next.js static export in out/ at clientokay.pages.dev.
+// Cloudflare Pages: serves the Next.js static export in out/ at clientokay.pages.dev,
+// plus functions/ (the waitlist endpoint) backed by the D1 database below.
 {
   "name": "clientokay",
   "pages_build_output_dir": "./out",
-  "compatibility_date": "2026-12-01"
+  "compatibility_date": "2026-12-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "clientokay-waitlist",
+      "database_id": "1d050669-f811-438d-aeac-d14c8cd23655",
+      "migrations_dir": "migrations"
+    }
+  ]
 }
