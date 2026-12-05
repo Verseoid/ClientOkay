@@ -64,7 +64,13 @@ export function StepChat() {
         <div className="msg them">Is December ready? Want to get it out of the way 🙏</div>
         {phase !== 'draft' && (
           <div className="msg me">December is ready for you<span className="url">clientokay.com/a/x7Kq…</span>
-            <span className="tick">{phase === 'sent' ? '✓' : '✓✓'}</span>
+            <span className="tick">10:42
+              {/* WhatsApp-style ticks: second check overlaps the first; coral once read */}
+              <svg viewBox="0 0 18 11" className={phase === 'sent' ? '' : 'read'} aria-label={phase === 'sent' ? 'Sent' : 'Read'}>
+                <path d="M1 6.2 3.9 9 10 1.6" />
+                {phase !== 'sent' && <path d="M7 8.2 7.8 9 13.9 1.6" />}
+              </svg>
+            </span>
           </div>
         )}
         {phase === 'typing' && <div className="msg them typing"><i /><i /><i /></div>}
