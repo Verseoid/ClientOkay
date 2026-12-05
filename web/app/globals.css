@@ -475,3 +475,8 @@ a { color: inherit; text-decoration: none; }
 .cv { position: relative; overflow: hidden; background: var(--line); }
 .demo-img .post-art { position: absolute; inset: 0; }
 .demo-badge { z-index: 1; }
+
+/* phone post artwork */
+.ph-post .post-art { position: absolute; inset: 0; transition: opacity .4s, scale .5s var(--ease); }
+.ph-done { position: relative; z-index: 1; }
+.phone.is-ok .ph-post .post-art { opacity: .18; scale: .94; }

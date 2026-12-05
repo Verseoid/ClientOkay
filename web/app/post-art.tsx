@@ -7,9 +7,9 @@ const sans = { fontFamily: 'var(--sans)', fontWeight: 600, letterSpacing: '-0.04
 const serif = { fontFamily: 'var(--serif)', fontStyle: 'italic' as const };
 const small = { fontFamily: 'var(--sans)', fontWeight: 500, fontSize: 4.2, letterSpacing: '0.12em' };
 
-export default function PostArt({ kind }: { kind: PostKind }) {
+export default function PostArt({ kind, fit = 'slice' }: { kind: PostKind; fit?: 'slice' | 'meet' }) {
   return (
-    <svg className="post-art" viewBox="0 0 100 125" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <svg className="post-art" viewBox="0 0 100 125" preserveAspectRatio={`xMidYMid ${fit}`} aria-hidden="true">
       {ART[kind]}
     </svg>
   );
