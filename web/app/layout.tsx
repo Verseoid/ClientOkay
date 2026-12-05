@@ -17,6 +17,7 @@ export const metadata: Metadata = {
   openGraph: { type: 'website', url: '/', siteName: 'ClientOkay', title: TITLE, description: DESCRIPTION, locale: 'en_IN' },
   twitter: { card: 'summary', title: TITLE, description: DESCRIPTION },
   robots: { index: true, follow: true },
+  verification: { google: 'DIRQStHrt09oDHQKHJ1bJgQGirG328A0A-ROcMFX7MA' }, // Google Search Console
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
