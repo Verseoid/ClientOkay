@@ -1,0 +1,6 @@
+// Static site on Cloudflare: serves the Next.js export in out/. No server code.
+{
+  "name": "clientokay",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./out", "not_found_handling": "404-page" }
+}
