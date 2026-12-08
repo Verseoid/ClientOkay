@@ -61,7 +61,7 @@ export function StepChat() {
     <div className="step-art chat" ref={root}>
       <div className="chat-top"><span className="chat-av">P</span><span><b>Priya</b><small>Brewhouse</small></span></div>
       <div className="chat-body" aria-live="polite">
-        <div className="msg them">Is December ready? Want to get it out of the way 🙏</div>
+        <div className="msg them">Is December ready? Want to get it out of the way.</div>
         {phase !== 'draft' && (
           <div className="msg me">December is ready for you<span className="url">clientokay.com/a/x7Kq…</span>
             <span className="tick">10:42
@@ -74,7 +74,7 @@ export function StepChat() {
           </div>
         )}
         {phase === 'typing' && <div className="msg them typing"><i /><i /><i /></div>}
-        {phase === 'replied' && <div className="msg them">Done. Approved all 12 🙌</div>}
+        {phase === 'replied' && <div className="msg them">Done. Approved all 12.</div>}
       </div>
       <div className="chat-compose">
         <span>{phase === 'draft' ? 'December is ready for you…' : 'Message'}</span>

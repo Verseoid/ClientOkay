@@ -75,7 +75,7 @@ export default function Home() {
                 <span className="fl-img" /><span className="fl-meta">Fri 11 · Instagram</span><b>Weekend hours are here.</b>
               </div></div>
               <div className="fl fl-l fl-2"><div className="fl-in fl-msg">
-                Can we try a warmer photo? And maybe shorter? 🙏<small>Client · 11:42 pm</small>
+                Can we try a warmer photo? And maybe shorter?<small>Client · 11:42 pm</small>
               </div></div>
               <div className="fl fl-l fl-3"><div className="fl-in fl-chip">
                 <i className="dot" />Follow-up #4 sent
@@ -111,7 +111,7 @@ export default function Home() {
 
         {/* 02 MANIFESTO: word reveal */}
         <section className="manifesto">
-          <span className="label">(01) The problem</span>
+          <span className="label">The problem</span>
           <p className="reveal-text">
             {MANIFESTO.map((part, i) =>
               typeof part === 'string'
@@ -126,8 +126,7 @@ export default function Home() {
           <div className="steps-track">
             <article className="step">
               <div className="step-text">
-                <span className="label">(02) How it works</span>
-                <span className="step-num">01</span>
+                <span className="label">How it works</span>
                 <h2>Drop in<br /><em>the month.</em></h2>
                 <p>Captions, creatives and dates for every brand, laid out the way your client already thinks: as a calendar.</p>
               </div>
@@ -135,7 +134,6 @@ export default function Home() {
             </article>
             <article className="step">
               <div className="step-text">
-                <span className="step-num">02</span>
                 <h2>Send<br /><em>one link.</em></h2>
                 <p>On WhatsApp, where your clients actually reply. No account, no password, no app to install.</p>
               </div>
@@ -143,7 +141,6 @@ export default function Home() {
             </article>
             <article className="step">
               <div className="step-text">
-                <span className="step-num">03</span>
                 <h2>They tap<br /><em>okay.</em></h2>
                 <p>Approve all, or comment on one. Nothing is published until a human says yes.</p>
               </div>
@@ -156,7 +153,7 @@ export default function Home() {
         <section className="stack">
           <div className="stack-stage">
             <div className="stack-head">
-              <span className="label">(03) Approval</span>
+              <span className="label">Approval</span>
               <h2>A month, <em>approved</em><br />before lunch.</h2>
             </div>
             <div className="cards" aria-hidden="true">
@@ -173,7 +170,7 @@ export default function Home() {
         {/* TRY IT: playable client view */}
         <section className="try" id="try">
           <div className="try-head">
-            <span className="label">(04) Try it</span>
+            <span className="label">Try it</span>
             <h2>Be the client<br />for <em>ten seconds.</em></h2>
             <p>This is what your client sees when they open the link. No app, no password. Tap away.</p>
           </div>
@@ -182,7 +179,7 @@ export default function Home() {
 
         {/* 05 REPORT */}
         <section className="report">
-          <span className="label">(05) Reporting</span>
+          <span className="label">Reporting</span>
           <h2 className="report-title">The report <em>writes itself.</em></h2>
           <p className="report-copy">Approvals, comments and publish dates roll into one clean monthly summary for every client. Nothing to assemble at the end of the month.</p>
         </section>
@@ -190,7 +187,7 @@ export default function Home() {
         {/* FAQ */}
         <section className="faq" id="faq">
           <div>
-            <span className="label">(06) Questions</span>
+            <span className="label">Questions</span>
             <h2 className="faq-title">Questions,<br /><em>answered.</em></h2>
           </div>
           <Faq />
